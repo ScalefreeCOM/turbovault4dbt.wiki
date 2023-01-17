@@ -52,7 +52,7 @@ The static part inside the record source column. Check [here](https://github.com
 ## Example
 
 See the following example values for each column. In total, they describe the object "Solution" from the source system "Salesforce".
-
+<div align="center" >
 <table border="1" cellpadding = "5">
 
 <tr>
@@ -92,3 +92,4 @@ See the following example values for each column. In total, they describe the ob
 <td>edwLoadDate </td>
 </tr>
 </table>
+</div>
