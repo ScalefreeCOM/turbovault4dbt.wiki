@@ -1,6 +1,6 @@
 ## Hubs *(aka hub_entities)*
 
-This table is all about defining the hub entities within your Data Vault. Here you configure the names of the hubs and their sources, which business key they have and where to find them in the source as well as the hashing order.
+This table is all about defining the hub entities within your Data Vault. Here you configure the names of the hubs, which business key they have and where to find them within the source as well as the hashing order.
 
 ## Columns
 
