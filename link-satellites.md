@@ -1,0 +1,85 @@
+## Link Satellites*(aka link_satellites)*
+
+This table is all about defining the satellites linked to a link within your Data Vault. Here you configure the names of the satellites, the names of the columns and where to find them within the source and a static column sort order.
+
+## Columns
+
+The following columns are required in the table / worksheet called "link_satellites" inside your metadata: 
+
+<table border="1" cellpadding = "5">
+
+<tr>
+<th>Name</th>
+<th>Explanation</th>
+</tr>
+<tr>
+<td>Satellite_Identifier</td>
+<td>A globally unique identifier of a satellite.  </td>
+</tr>
+<tr>
+<td>Target_Satellite_Table_Physical_Name</td>
+<td>The name of this satellite object. Will be used for naming the generated satellite model. </td>
+</tr>
+<tr>
+<td>Source_Table_Identifier</td>
+<td>The global identifier of the source. Used to create a relation between satellite and source. </td>
+</tr>
+<tr>
+<td>Source_Column_Physical_Name</td>
+<td>The physical name of the column in the source data. </td>
+</tr>
+<tr>
+<td>Link_Primary_Key_Physical_Name</td>
+<td>The physical name of the primary key / hashkey from the parent hub. </td>
+</tr>
+<tr>
+<td>Target_Column_Physical_Name</td>
+<td>The physical name of the column in the satellite.</td>
+</tr>
+<tr>
+<td>Target_Column_Sort_Order</td>
+<td>The position of the column in the sort order. </td>
+</tr>
+</table>
+
+
+## Example
+
+See the following example values for each column. In total, they describe the satellite "solution_data_sfdc_lrn_s" from the parent hub "solution_h".
+<div align="center" >
+<table border="1" cellpadding = "5">
+
+<tr>
+<th>Column</th>
+<th>Example</th>
+</tr>
+<tr>
+<td>Satellite_Identifier</td>
+<td></td>
+</tr>
+<tr>
+<td>Target_Satellite_Table_Physical_Name</td>
+<td></td>
+</tr>
+<tr>
+<td>Source_Table_Identifier</td>
+<td></td>
+</tr>
+<tr>
+<td>Source_Column_Physical_Name</td>
+<td></td>
+</tr>
+<tr>
+<td>Link_Primary_Key_Physical_Name</td>
+<td></td>
+</tr>
+<tr>
+<td>Target_Column_Physical_Name</td>
+<td></td>
+</tr>
+<tr>
+<td>Target_Column_Sort_Order</td>
+<td></td>
+</tr>
+</table>
+</div>
