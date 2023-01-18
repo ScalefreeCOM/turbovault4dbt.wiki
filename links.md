@@ -59,7 +59,7 @@ See the following example values for each column. In total, they describe the sa
 </tr>
 <tr>
 <td>Target_Satellite_Table_Physical_Name</td>
-<td>solution_data_sfdc_lrn_s</td>
+<td></td>
 </tr>
 <tr>
 <td>Source_Table_Identifier</td>
