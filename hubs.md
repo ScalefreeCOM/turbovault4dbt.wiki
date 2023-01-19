@@ -13,35 +13,35 @@ The following columns are required in the table / worksheet called "hub_entities
 <th>Explanation</th>
 </tr>
 <tr>
-<td>Hub_Identifier</td>
+<th>Hub_Identifier</td>
 <td>A globally unique identifier of this one hub object.  </td>
 </tr>
 <tr>
-<td>Target_Hub_Table_Physical_Name</td>
+<th>Target_Hub_Table_Physical_Name</td>
 <td>The name of this hub object. Will be used for naming the generated hub model. </td>
 </tr>
 <tr>
-<td>Source_Table_Identifier</td>
+<th>Source_Table_Identifier</td>
 <td>The global identifier of the source. Used to create a relation between hub and source. </td>
 </tr>
 <tr>
-<td>Source_Table_Physical_Name</td>
+<th>Source_Table_Physical_Name</td>
 <td>The physical name of the table that holds the data of this source object. </td>
 </tr>
 <tr>
-<td>Source_Column_Physical_Name</td>
+<th>Source_Column_Physical_Name</td>
 <td>The physical name of the business key column in the source data. </td>
 </tr>
 <tr>
-<td>Business_Key_Physical_Name</td>
+<th>Business_Key_Physical_Name</td>
 <td>The physical name of the business key column in the hub.</td>
 </tr>
 <tr>
-<td>Target_Column_Sort_Order</td>
+<th>Target_Column_Sort_Order</td>
 <td>The position of the business key in the sort order for the hashkey generation. </td>
 </tr>
 <tr>
-<td>Target_Primary_Key_Physical_Name</td>
+<th>Target_Primary_Key_Physical_Name</td>
 <td>The physical name of the primary key / hash key for the hub object.</td>
 </tr>
 </table>
@@ -58,35 +58,35 @@ See the following example values for each column. In total, they describe the hu
 <th>Example</th>
 </tr>
 <tr>
-<td>Hub_Identifier</td>
+<th>Hub_Identifier</td>
 <td>H0001</td>
 </tr>
 <tr>
-<td>Target_Hub_Table_Physical_Name</td>
+<th>Target_Hub_Table_Physical_Name</td>
 <td>solution_h</td>
 </tr>
 <tr>
-<td>Source_Table_Identifier</td>
+<th>Source_Table_Identifier</td>
 <td>SRC001</td>
 </tr>
 <tr>
-<td>Source_Table_Physical_Name</td>
+<th>Source_Table_Physical_Name</td>
 <td>dbt_stage.stage_solution</td>
 </tr>
 <tr>
-<td>Source_Column_Physical_Name</td>
+<th>Source_Column_Physical_Name</td>
 <td>SolutionNumber</td>
 </tr>
 <tr>
-<td>Business_Key_Physical_Name</td>
+<th>Business_Key_Physical_Name</td>
 <td>SolutionNumber</td>
 </tr>
 <tr>
-<td>Target_Column_Sort_Order</td>
+<th>Target_Column_Sort_Order</td>
 <td>1</td>
 </tr>
 <tr>
-<td>Target_Primary_Key_Physical_Name</td>
+<th>Target_Primary_Key_Physical_Name</td>
 <td>hk_solution_h</td>
 </tr>
 </table>
