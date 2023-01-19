@@ -30,7 +30,7 @@ The following columns are required in the table / worksheet called "link_satelli
 </tr>
 <tr>
 <td>Link_Primary_Key_Physical_Name</td>
-<td>The physical name of the primary key / hashkey from the parent hub. </td>
+<td>The physical name of the primary key / hashkey from the parent link. </td>
 </tr>
 <tr>
 <td>Target_Column_Physical_Name</td>
