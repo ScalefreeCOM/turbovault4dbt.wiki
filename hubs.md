@@ -55,8 +55,6 @@ See the following example values for each column. In total, they describe the hu
 <table border="1" cellpadding = "5">
 
 <tr>
-<th>Name</th>
-<th>Explanation</th>
 <th>Hub_Identifier</td>
 <th>Target_Hub_Table_Physical_Name</td>
 <th>Source_Table_Identifier</td>
