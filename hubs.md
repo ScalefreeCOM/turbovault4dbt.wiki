@@ -75,17 +75,6 @@ See the following example values for each column. In total, they describe the hu
 <td>hk_solution_h</td>
 </tr>
 <tr>
-<th>Hub_Identifier</td>
-<th>Target_Hub_Table_Physical_Name</td>
-<th>Source_Table_Identifier</td>
-<th>Source_Table_Physical_Name</td>
-<th>Source_Column_Physical_Name</td>
-<th>Business_Key_Physical_Name</td>
-<th>Target_Column_Sort_Order</td>
-<th>Target_Primary_Key_Physical_Name</td>
-</tr>
-
-<tr>
 <td>H0001</td>
 <td>solution_h</td>
 <td>SRC001</td>
