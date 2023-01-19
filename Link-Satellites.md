@@ -1,6 +1,6 @@
-## Link Satellites*(aka link_satellites)*
+## Link Satellites *(aka link_satellites)*
 
-This table is all about defining the satellites linked to a link within your Data Vault. Here you configure the names of the satellites, the names of the columns and where to find them within the source and a static column sort order.
+This table is all about defining the satellites linked to a parent link within your Data Vault. Here you configure the names of the satellites, the names of the columns and where to find them within the source.
 
 ## Columns
 
@@ -50,36 +50,53 @@ See the following example values for each column. In total, they describe the sa
 <table border="1" cellpadding = "5">
 
 <tr>
-<th>Column</th>
-<th>Example</th>
-</tr>
-<tr>
 <td>Satellite_Identifier</td>
-<td></td>
-</tr>
-<tr>
 <td>Target_Satellite_Table_Physical_Name</td>
-<td></td>
-</tr>
-<tr>
 <td>Source_Table_Identifier</td>
-<td></td>
-</tr>
-<tr>
 <td>Source_Column_Physical_Name</td>
-<td></td>
-</tr>
-<tr>
 <td>Link_Primary_Key_Physical_Name</td>
-<td></td>
-</tr>
-<tr>
 <td>Target_Column_Physical_Name</td>
-<td></td>
-</tr>
-<tr>
 <td>Target_Column_Sort_Order</td>
-<td></td>
+</tr>
+
+<tr>
+<td>S0001</td>
+<td>solution_data_sfdc_lrn_s</td>
+<td>SRC0001</td>
+<td>IsDeleted</td>
+<td>hk_solution_h</td>
+<td>IsDeleted</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>S0001</td>
+<td>solution_data_sfdc_lrn_s</td>
+<td>SRC0001</td>
+<td>SolutionName</td>
+<td>hk_solution_h</td>
+<td>SolutionName</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+
+<tr>
+<td>S0001</td>
+<td>solution_data_sfdc_lrn_s</td>
+<td>SRC0001</td>
+<td>Encryption_Key__c</td>
+<td>hk_solution_h</td>
+<td>Encryption_Key__c</td>
+<td>17</td>
 </tr>
 </table>
 </div>
