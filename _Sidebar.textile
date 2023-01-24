@@ -1,5 +1,4 @@
 <u> **Table of Content** </u>
-# "What is TurboVault4dbt?":what-is-TurboVault4dbt
 # "Installation":installation
 # "The Metadata":metadata
 ## "Sources":sources
