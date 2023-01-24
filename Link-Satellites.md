@@ -60,8 +60,8 @@ See the following example values for each column. In total, they describe the sa
 </tr>
 
 <tr>
-<td>S0001</td>
-<td>solution_data_sfdc_lrn_s</td>
+<td>S0002</td>
+<td>solution_data_sfdc_lrn_ls</td>
 <td>SRC0001</td>
 <td>IsDeleted</td>
 <td>hk_solution_h</td>
@@ -70,8 +70,8 @@ See the following example values for each column. In total, they describe the sa
 </tr>
 
 <tr>
-<td>S0001</td>
-<td>solution_data_sfdc_lrn_s</td>
+<td>S0002</td>
+<td>solution_data_sfdc_lrn_ls</td>
 <td>SRC0001</td>
 <td>SolutionName</td>
 <td>hk_solution_h</td>
@@ -90,8 +90,8 @@ See the following example values for each column. In total, they describe the sa
 </tr>
 
 <tr>
-<td>S0001</td>
-<td>solution_data_sfdc_lrn_s</td>
+<td>S0002</td>
+<td>solution_data_sfdc_lrn_ls</td>
 <td>SRC0001</td>
 <td>Encryption_Key__c</td>
 <td>hk_solution_h</td>
