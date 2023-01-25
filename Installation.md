@@ -2,3 +2,4 @@
 1. Clone the repository into Your personal workspace. Further information on how to clone a repository can be found [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
 2. Make sure that Python is installed. If You prefer working with a virtual environment, You may create one. Infortmation on how to create one can be found [here](https://docs.python.org/3/library/venv.html).
 3. Use pip to install the necessary python libraries using the provided [requirements.txt](https://github.com/ScalefreeCOM/turbovault4dbt/blob/main/requirements.txt).
+4. Configure the [config.ini](https://github.com/ScalefreeCOM/turbovault4dbt/blob/main/config.ini) by adding global variables and Your OAuth / credential paths to create a connection to Your metadata database.
