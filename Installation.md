@@ -1,1 +1,2 @@
- 
+ ## Installation
+To install TurboVault4dbt, all You have to do is clone the repository into Your personal workspace. Further information on how to clone a repository can be found [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
