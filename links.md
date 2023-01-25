@@ -1,10 +1,10 @@
 ## Links *(aka link_entities)*
 
-This table is all about defining the link entities within your Data Vault. Here you configure the names of the links, foreign keys (e.g. Hub Hashkeys) and detailed information about possible prejoins.
+This table is all about defining the link entities within your Data Vault. Here you configure the names of the links, foreign keys (e.g. Hub Hashkeys) and detailed information about possible prejoins. Further information regarding prejoins can be found here about the parameter "prejoined columns".
 
 ## Columns
 
-The following columns are required in the table / worksheet called "hub_entities" inside your metadata: 
+The following columns are required in the table / worksheet called "link_entities" inside your metadata: 
 
 <table border="1" cellpadding = "5">
 <tr>
