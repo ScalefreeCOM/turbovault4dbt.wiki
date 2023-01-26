@@ -45,7 +45,7 @@ The following columns are required in the table / worksheet called "link_satelli
 
 ## Example
 
-See the following example values for each column. In total, they describe the satellite "solution_data_sfdc_lrn_ls" from the parent hub "solution_l".
+See the following example values for each column. In total, they describe the satellite "solution_data_sfdc_lrn_ls" from the parent link "solution_contact_sfdc_l".
 <div align="center" >
 <table border="1" cellpadding = "5">
 
