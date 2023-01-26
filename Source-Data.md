@@ -56,39 +56,23 @@ See the following example values for each column. In total, they describe the ob
 <table border="1" cellpadding = "5">
 
 <tr>
-<th>Column</th>
-<th>Example</th>
+<th>Source_Table_Identifier</td>
+<th>Source_System</td>
+<th>Source_Object</td>
+<th>Source_Schema_Physical_Name</td>
+<th>Source_Table_Physical_Name</td>
+<th>Record_Source_Column</td>
+<th>Static_Part_of_Record_Source_Column</td>
+<th>Load_Date_Column</td>
 </tr>
 <tr>
-<td>Source_Table_Identifier</td>
 <td>SRC0001</td>
-</tr>
-<tr>
-<td>Source_System</td>
 <td>SFDC</td>
-</tr>
-<tr>
-<td>Source_Object</td>
 <td>Solution </td>
-</tr>
-<tr>
-<td>Source_Schema_Physical_Name</td>
 <td>SALESFORCE_STAGE </td>
-</tr>
-<tr>
-<td>Source_Table_Physical_Name</td>
 <td>stage_sfdc_solution </td>
-</tr>
-<tr>
-<td>Record_Source_Column</td>
 <td>rsrc_file </td>
-</tr>
-<tr>
-<td>Static_Part_of_Record_Source_Column</td>
 <td>*/SALESFORCE/06sIPY/Solution/*</td>
-</tr>
-<tr>
-<td>Load_Date_Column</td>
 <td>edwLoadDate </td>
 </tr>
 </table>
