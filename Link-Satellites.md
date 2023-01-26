@@ -38,14 +38,14 @@ The following columns are required in the table / worksheet called "link_satelli
 </tr>
 <tr>
 <td>Target_Column_Sort_Order</td>
-<td>The position of the column in the sort order. </td>
+<td>The position of the column in the sort order for hashdiff generation. </td>
 </tr>
 </table>
 
 
 ## Example
 
-See the following example values for each column. In total, they describe the satellite "solution_data_sfdc_lrn_s" from the parent hub "solution_h".
+See the following example values for each column. In total, they describe the satellite "solution_data_sfdc_lrn_ls" from the parent link "solution_contact_sfdc_l".
 <div align="center" >
 <table border="1" cellpadding = "5">
 

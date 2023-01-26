@@ -13,7 +13,7 @@ Your metadata needs to be stored in the following five tables/worksheets: source
 Currently, TurboVault4dbt supports metadata input from Snowflake, BigQuery, GoogleSheets and Excel. Our developers are constantly working on adding new connectors for more databases.
 
 ## How do I install TurboVault4dbt?
-
+To install Turbovault4dbt follow the instructions on [this page](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/installation).
 ## How do I connect TurboVault4dbt with my metadata?
 You can configure the connection to Your metadata storage in the config.ini. Further explanation for the configuration input can be found here (link to config-explanation).
 

@@ -1,4 +1,4 @@
-## Sources *(aka source_data)*
+## Source Data *(aka source_data)*
 
 This table is all about defining your source objects of data. Here you configure the names of the sources, where they are located in the database, which metadata they have available, etc.
 

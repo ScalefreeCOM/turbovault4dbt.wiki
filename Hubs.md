@@ -37,7 +37,7 @@ The following columns are required in the table / worksheet called "hub_entities
 </tr>
 <tr>
 <td>Target_Column_Sort_Order</td>
-<td>The position of the business key in the sort order for the hashkey generation. </td>
+<td>The position of the business key in the sort order for the hashkey generation. Influences the order of composite business keys.</td>
 </tr>
 <tr>
 <td>Target_Primary_Key_Physical_Name</td>

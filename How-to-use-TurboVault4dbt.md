@@ -1,0 +1,2 @@
+## Usage
+TurboVault4dbt is used to automatically generate and create dbt models for Your Data Vault 2.0 using our datavault4dbt templates. Based on Your metadata input, TurboVault4dbt will process the information and store ready-to-execute dbt models in Your local file system.

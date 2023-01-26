@@ -38,7 +38,7 @@ The following columns are required in the table / worksheet called "hub_satellit
 </tr>
 <tr>
 <td>Target_Column_Sort_Order</td>
-<td>The position of the column in the sort order. </td>
+<td>The position of the column in the sort order for hashdiff generation. </td>
 </tr>
 </table>
 
