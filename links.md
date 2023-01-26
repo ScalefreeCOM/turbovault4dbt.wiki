@@ -66,7 +66,7 @@ The following columns are required in the table / worksheet called "link_entitie
 
 ## Example
 
-See the following example values for each column. In total, they describe the link "solution_contact_sfdc_l" from the source system "Salesforce_Solution".
+See the following example values for each column. In total, they describe the link "solution_contact_sfdc_l" between the hubs "solution_h" and "contact_h" from the source system "Salesforce".
 <div align="center" >
 <table border="1" cellpadding = "5">
 
