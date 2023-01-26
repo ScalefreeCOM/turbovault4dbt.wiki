@@ -1,6 +1,6 @@
 ## Links *(aka link_entities)*
 
-This table is all about defining the link entities within your Data Vault. Here you configure the names of the links, foreign keys (e.g. Hub Hashkeys) and detailed information about possible prejoins. Further information regarding prejoins can be found [here](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Staging) about the parameter "prejoined columns".
+This table is all about defining the link entities within your Data Vault. Here you configure the names of the links, foreign keys (e.g. Hub Hashkeys) and detailed information about possible prejoins. Further information regarding prejoins can be found [here](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Staging) next to the parameter "prejoined columns".
 
 ## Columns
 
