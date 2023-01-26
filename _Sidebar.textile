@@ -2,8 +2,8 @@
 # "Installation":installation
 # "The Metadata":metadata
 ## "Source Data":source-data
-## "Hubs":hubs
-## "Links":links
+## "Hub Entities":hubs
+## "Link Entities":links
 ## "Hub Satellites":hub-satellites
 ## "Link Satellites":link-satellites
 # "Connect to your Metadata":connect-to-metadata
