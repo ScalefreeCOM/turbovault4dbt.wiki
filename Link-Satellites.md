@@ -64,7 +64,7 @@ See the following example values for each column. In total, they describe the sa
 <td>solution_data_sfdc_lrn_ls</td>
 <td>SRC0001</td>
 <td>IsDeleted</td>
-<td>hk_solution_l</td>
+<td>hk_solution_data_sfdc_l</td>
 <td>IsDeleted</td>
 <td>1</td>
 </tr>
