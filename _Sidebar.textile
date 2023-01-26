@@ -1,7 +1,7 @@
 <u> **Table of Content** </u>
 # "Installation":installation
 # "The Metadata":metadata
-## "Sources":source-data
+## "Source Data":source-data
 ## "Hubs":hubs
 ## "Links":links
 ## "Hub Satellites":hub-satellites
