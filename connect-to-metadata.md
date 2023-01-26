@@ -43,7 +43,8 @@ To connect Turbovault4dbt with your Snowflake Account, you have to add the follo
 ### Prerequisites
 
 - Enable the [Google BigQuery API](https://cloud.google.com/bigquery) for your BigQuery project
-- 
+- [Create a Service Account](https://cloud.google.com/iam/docs/creating-managing-service-accounts) that has access to your BigQuery project
+- [Create and download](https://cloud.google.com/iam/docs/creating-managing-service-account-keys) a JSON Account Key for your Service Account
 
 
 To connect Turbovault4dbt with your Google BigQuery database, you have to add the following 2 parameters to your config.ini:
@@ -53,4 +54,34 @@ To connect Turbovault4dbt with your Google BigQuery database, you have to add th
     credential_path = <absolute_path_of_credential_file>
 
 - **metadata_dataset**: Name of the dataset (aka schema) within the database that your credentials have access to.
-- **credential_path**: 
+- **credential_path**: The absolute path of the JSON file that holds the Account Key for your Service Account. Must include the actual file name.
+
+## Excel
+
+### Prerequisites
+
+- Having the .xlsx file that holds the five metadata sheets available on your local machine
+
+To connect Turbovault4dbt to a locally available Excel file, you have to add the following parameter to your config.ini:
+
+    [Excel]
+    excel_path = <absolute_path_of_credential_file>
+
+- **excel_path**: The absolute path to your .xlsx file. Must include the actual file name.
+
+## Google Sheets
+
+### Prerequisites
+
+- Enable the [Google Sheets API](https://console.cloud.google.com/flows/enableapi?apiid=sheets.googleapis.com) for your GCP Project
+- [Authorize OAuth credentials](https://developers.google.com/sheets/api/quickstart/python#authorize_credentials_for_a_desktop_application) for the Google Sheet and save the downloaded JSON on your local machine
+- Have a Google Sheet available that holds your metadata
+
+To connect TurboVault4dbt to your Google Sheet, you have to add the following 2 parameters to your config.ini: 
+
+    [Google Sheets]
+    sheet_url = <url_to_google_sheet>
+    gcp_oauth_credentials = <absolute_path_to_credentials>
+
+- **sheet_url**: The URL of your google share. Retrieve it by using "Share"->"Copy Link"
+- **gcp_oauth_credentials**: The absolute path to the OAuth credential JSON file on your local machine. Must include the actual file name. 
