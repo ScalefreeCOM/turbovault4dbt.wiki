@@ -16,7 +16,7 @@ The following columns are required in the table / worksheet called "link_entitie
 <td>A globally unique identifier of this one link object.  </td>
 </tr>
 <tr>
-<td>Target_link_table_physical_name</td>
+<td>Target_Link_Table_Physical_Name</td>
 <td>The name of this link object. Will be used for naming the generated link model. </td>
 </tr>
 <tr>
