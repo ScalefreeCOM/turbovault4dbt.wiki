@@ -8,6 +8,7 @@ The config.ini is the main spot for users to configure their Turbovault4dbt expe
     stage_schema =
     rdv_schema =
     metadata_dataset =
+    project_id =
     hashdiff_naming = hd_@@SatName
     model_path = ../models/BigQuery/@@entitytype/@@SourceSystem/
     credential_path =

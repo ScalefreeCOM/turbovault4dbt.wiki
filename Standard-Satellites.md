@@ -1,10 +1,10 @@
-## Link Satellites *(aka link_satellites)*
+### Standard Satellites *(aka standard_satellites)*
 
-This table is all about defining the satellites linked to a parent link within your Data Vault. Here you configure the names of the satellites, the names of the columns and where to find them within the source.
+This table is all about defining the standard satellites linked to a parent hub or link within your Data Vault. Here you configure the names of the satellites, the names of the columns and where to find them within the source.
 
 ## Columns
 
-The following columns are required in the table / worksheet called "link_satellites" inside your metadata: 
+The following columns are required in the table / worksheet called "standard_satellite" inside your metadata: 
 
 <table border="1" cellpadding = "5">
 
@@ -29,8 +29,12 @@ The following columns are required in the table / worksheet called "link_satelli
 <td>The physical name of the column in the source data. </td>
 </tr>
 <tr>
-<td>Link_Primary_Key_Physical_Name</td>
-<td>The physical name of the primary key / hashkey from the parent link. </td>
+<td>Parent_Identifier</td>
+<td>The unique identifier of the Hub or Link entity defined in the metadata </td>
+</tr>
+<tr>
+<td>Parent_Primary_Key_Physical_Name</td>
+<td>The physical name of the primary key / hashkey from the parent hub or link. </td>
 </tr>
 <tr>
 <td>Target_Column_Physical_Name</td>
@@ -43,7 +47,70 @@ The following columns are required in the table / worksheet called "link_satelli
 </table>
 
 
-## Example
+## Example Satellite Hub
+
+See the following example values for each column. In total, they describe the satellite "solution_data_sfdc_lrn_s" from the parent hub "solution_h".
+<div align="center" >
+<table border="1" cellpadding = "5">
+
+<tr>
+<td>Satellite_Identifier</td>
+<td>Target_Satellite_Table_Physical_Name</td>
+<td>Source_Table_Identifier</td>
+<td>Source_Column_Physical_Name</td>
+<td>Parent_Identifier</td>
+<td>Parent_Primary_Key_Physical_Name</td>
+<td>Target_Column_Physical_Name</td>
+<td>Target_Column_Sort_Order</td>
+</tr>
+
+<tr>
+<td>S0001</td>
+<td>solution_data_sfdc_lrn_s</td>
+<td>SRC0001</td>
+<td>IsDeleted</td>
+<td>H001</td>
+<td>hk_solution_h</td>
+<td>IsDeleted</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>S0001</td>
+<td>solution_data_sfdc_lrn_s</td>
+<td>SRC0001</td>
+<td>SolutionName</td>
+<td>H001</td>
+<td>hk_solution_h</td>
+<td>SolutionName</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+
+<tr>
+<td>S0001</td>
+<td>solution_data_sfdc_lrn_s</td>
+<td>SRC0001</td>
+<td>Encryption_Key__c</td>
+<td>H001</td>
+<td>hk_solution_h</td>
+<td>Encryption_Key__c</td>
+<td>17</td>
+</tr>
+</table>
+</div>
+
+## Example Satellite Link
 
 See the following example values for each column. In total, they describe the satellite "solution_data_sfdc_lrn_ls" from the parent link "solution_data_sfdc_lrn_l".
 <div align="center" >
@@ -54,6 +121,7 @@ See the following example values for each column. In total, they describe the sa
 <td>Target_Satellite_Table_Physical_Name</td>
 <td>Source_Table_Identifier</td>
 <td>Source_Column_Physical_Name</td>
+<td>Parent_Identifier</td>
 <td>Link_Primary_Key_Physical_Name</td>
 <td>Target_Column_Physical_Name</td>
 <td>Target_Column_Sort_Order</td>
@@ -64,6 +132,7 @@ See the following example values for each column. In total, they describe the sa
 <td>solution_data_sfdc_lrn_ls</td>
 <td>SRC0001</td>
 <td>IsDeleted</td>
+<td>L001</td>
 <td>hk_solution_data_sfdc_l</td>
 <td>IsDeleted</td>
 <td>1</td>
@@ -74,12 +143,14 @@ See the following example values for each column. In total, they describe the sa
 <td>solution_data_sfdc_lrn_ls</td>
 <td>SRC0001</td>
 <td>SolutionName</td>
+<td>L001</td>
 <td>hk_solution_data_sfdc_l</td>
 <td>SolutionName</td>
 <td>2</td>
 </tr>
 
 <tr>
+<td>...</td>
 <td>...</td>
 <td>...</td>
 <td>...</td>
@@ -94,6 +165,7 @@ See the following example values for each column. In total, they describe the sa
 <td>solution_data_sfdc_lrn_ls</td>
 <td>SRC0001</td>
 <td>Encryption_Key__c</td>
+<td>L001</td>
 <td>hk_solution_data_sfdc_l</td>
 <td>Encryption_Key__c</td>
 <td>17</td>

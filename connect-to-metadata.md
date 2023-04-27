@@ -47,13 +47,15 @@ To connect Turbovault4dbt with your Snowflake Account, you have to add the follo
 - [Create and download](https://cloud.google.com/iam/docs/creating-managing-service-account-keys) a JSON Account Key for your Service Account
 
 
-To connect Turbovault4dbt with your Google BigQuery database, you have to add the following 2 parameters to your config.ini:
+To connect Turbovault4dbt with your Google BigQuery database, you have to add the following 3 parameters to your config.ini:
 
     [BigQuery]
     metadata_dataset = <your_dataset>
+    project_id = <your_project>
     credential_path = <absolute_path_of_credential_file>
 
 - **metadata_dataset**: Name of the dataset (aka schema) within the database that your credentials have access to.
+- **project_id**: ID of the project within your organisation that your credentials have access to.
 - **credential_path**: The absolute path of the JSON file that holds the Account Key for your Service Account. Must include the actual file name.
 
 ## Excel

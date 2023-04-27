@@ -2,9 +2,14 @@
 # "Installation":installation
 # "The Metadata":metadata
 ## "Source Data":source-data
-## "Hub Entities":hubs
-## "Link Entities":links
-## "Hub Satellites":hub-satellites
-## "Link Satellites":link-satellites
+## "Standard Hub":hubs
+## "Link Entities"
+### "Standard Links":links
+### "Non-Historized Links":nh-links
+## "Satellites":
+### "Standard Satellites":standard-satellites
+### "Non-Historized Satellites":nh-satellites
+### "Multi-Active Satellites":ma-satellites
+## "Point-In-Time Tables":PIT
 # "Connect to your Metadata":connect-to-metadata
 # "Config.ini":config

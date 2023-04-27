@@ -1,10 +1,10 @@
-## Links *(aka link_entities)*
+## Standard Links *(aka standard_links)*
 
-This table is all about defining the link entities within your Data Vault. Here you configure the names of the links, foreign keys (e.g. Hub Hashkeys) and detailed information about possible prejoins.
+This table is all about defining the standard link entities within your Data Vault. Here you configure the names of the links, foreign keys (e.g. Hub Hashkeys) and detailed information about possible prejoins.
 
 ## Columns
 
-The following columns are required in the table / worksheet called "link_entities" inside your metadata: 
+The following columns are required in the table / worksheet called "standard_link" inside your metadata: 
 
 <table border="1" cellpadding = "5">
 <tr>
