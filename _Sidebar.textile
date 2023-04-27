@@ -6,5 +6,6 @@
 ## "Link Entities":links
 ## "Hub Satellites":hub-satellites
 ## "Link Satellites":link-satellites
+# "YML File Generation":YML-Generation
 # "Connect to your Metadata":connect-to-metadata
 # "Config.ini":config
