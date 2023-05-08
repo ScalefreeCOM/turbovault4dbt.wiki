@@ -63,14 +63,20 @@ The following columns are required in the table / worksheet called "non_historiz
 <td>Target_Primary_Key_Physical_Name</td>
 <td>The physical name of the primary key / hash key for the link object.</td>
 </tr>
+<tr>
+<td>Record_Tracking_Satellite</td>
+<td>A flag that indicates if a record tracking satellite should be generated. Inputs are 1 and 0 or empty. 1 if you want to create a record trecking satellite, 0 or empty if not.</td>
+</tr>
 </table>
 
+## Dependent Child 
 
+Turbovault4dbt also allows the generation of dependent child links, therefore you just have to leave the three coloumns for the Hub_identifier, Hub_primary_key_physical_name and Target_column_physical_name empty. An example is shown below.
 
 
 ## Example
 
-See the following example values for each column. In total, they describe the non historized link "solution_contact_sfdc_l" between the hubs "solution_h" and "contact_h" from the source system "Salesforce".
+See the following example values for each column. In total, they describe the non historized link "solution_contact_sfdc_nl" between the hubs "solution_h" and "contact_h" from the source system "Salesforce".
 <div align="center" >
 <table border="1" cellpadding = "5">
 
@@ -88,6 +94,7 @@ See the following example values for each column. In total, they describe the no
 <th>Target_column_physical_name</td>
 <th>Target_Column_Sort_Order</td>
 <th>Target_Primary_Key_Physical_Name</td>
+<th>Record_Tracking_Satellite</td>
 </tr>
 <tr>
 <td>L0001</td>
@@ -103,6 +110,7 @@ See the following example values for each column. In total, they describe the no
 <td>hk_contact_h</td>
 <td>2</td>
 <td>hk_solution_contact_sfdc_l</td>
+<td>1</td>
 </tr>
 <tr>
 <td>L0001</td>
@@ -118,6 +126,11 @@ See the following example values for each column. In total, they describe the no
 <td>hk_solution_h</td>
 <td>1</td>
 <td>hk_solution_contact_sfdc_l</td>
+<td>1</td>
 </tr>
 </table>
 </div>
+
+## Example Non Historized Dependent Child Link
+
+See the following example values for each column. In total, they describe the dependet child link "" between the hubs "" and "" from the source system "".

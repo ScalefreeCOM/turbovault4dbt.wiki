@@ -42,9 +42,9 @@ The following columns are required in the table / worksheet called "non_historiz
 </table>
 
 
-## Example
+## Example Hub
 
-See the following example values for each column. In total, they describe the multi active satellite "customer_number_tpch_n_ma_s" from the parent hub "customer_h".
+See the following example values for each column. In total, they describe the non historized satellite "orders_tpch_n_ns" from the parent hub "orders_h".
 <div align="center" >
 <table border="1" cellpadding = "5">
 
@@ -59,23 +59,23 @@ See the following example values for each column. In total, they describe the mu
 </tr>
 
 <tr>
-<td>S0001</td>
-<td>customer_number_tpch_n_ma_s</td>
-<td>SRC0001</td>
-<td>C_ACCTBAL</td>
-<td>H001</td>
-<td>hk_customer_h</td>
-<td>C_ACCTBAL</td>
+<td>NS0001</td>
+<td>orders_tpch_n_ns</td>
+<td>SRC0002</td>
+<td>O_ORDERSTATUS</td>
+<td>H0002</td>
+<td>hk_orders_h</td>
+<td>O_ORDERSTATUS</td>
 </tr>
 
 <tr>
-<td>S0001</td>
-<td>customer_number_tpch_n_ma_s</td>
-<td>SRC0001</td>
-<td>C_COMMENT</td>
-<td>H001</td>
-<td>hk_customer_h</td>
-<td>C_COMMENT</td>
+<td>NS0001</td>
+<td>orders_tpch_n_ns</td>
+<td>SRC0002</td>
+<td>O_TOTALPRICE</td>
+<td>H0002</td>
+<td>hk_orders_h</td>
+<td>O_TOTALPRICE</td>
 </tr>
 
 <tr>
@@ -89,13 +89,71 @@ See the following example values for each column. In total, they describe the mu
 </tr>
 
 <tr>
-<td>S0001</td>
-<td>customer_number_tpch_n_ma_s</td>
-<td>SRC0001</td>
-<td>C_MKTSEGMENT</td>
-<td>H001</td>
-<td>hk_customer_h</td>
-<td>C_MKTSEGMENT</td>
+<td>NS0001</td>
+<td>orders_tpch_n_ns</td>
+<td>SRC0002</td>
+<td>O_ORDERDATE</td>
+<td>H0002</td>
+<td>hk_orders_h</td>
+<td>O_ORDERDATE</td>
+</tr>
+</table>
+</div>
+
+## Example Link
+
+See the following example values for each column. In total, they describe the non historized satellite "orders_tpch_n_ns" from the parent hub "orders_h".
+<div align="center" >
+<table border="1" cellpadding = "5">
+
+<tr>
+<td>NH_Satellite_Identifier</td>
+<td>Target_Satellite_Table_Physical_Name</td>
+<td>Source_Table_Identifier</td>
+<td>Source_Column_Physical_Name</td>
+<td>Parent_Identifier</td>
+<td>Parent_Primary_Key_Physical_Name</td>
+<td>Target_Column_Physical_Name</td>
+</tr>
+
+<tr>
+<td>NS0002</td>
+<td>orders_part_tpch_n_ns</td>
+<td>SRC0002</td>
+<td>O_ORDERSTATUS</td>
+<td>L0001</td>
+<td>hk_orders_part_l</td>
+<td>O_ORDERSTATUS</td>
+</tr>
+
+<tr>
+<td>NS0002</td>
+<td>orders_part_tpch_n_ns</td>
+<td>SRC0002</td>
+<td>O_TOTALPRICE</td>
+<td>L0001</td>
+<td>hk_orders_part_l</td>
+<td>O_TOTALPRICE</td>
+</tr>
+
+<tr>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+
+<tr>
+<td>NS0002</td>
+<td>orders_part_tpch_n_ns</td>
+<td>SRC0002</td>
+<td>O_ORDERDATE</td>
+<td>L0001</td>
+<td>hk_orders_part_l</td>
+<td>O_ORDERDATE</td>
 </tr>
 </table>
 </div>

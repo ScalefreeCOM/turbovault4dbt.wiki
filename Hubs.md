@@ -43,6 +43,10 @@ The following columns are required in the table / worksheet called "hub_entities
 <td>Target_Primary_Key_Physical_Name</td>
 <td>The physical name of the primary key / hash key for the hub object.</td>
 </tr>
+<tr>
+<td>Record_Tracking_Satellite</td>
+<td>A flag that indicates if a record tracking satellite should be generated. Inputs are 1 and 0 or empty. 1 if you want to create a record trecking satellite, 0 or empty if not.</td>
+</tr>
 </table>
 
 
@@ -63,6 +67,7 @@ See the following example values for each column. In total, they describe the hu
 <th>Business_Key_Physical_Name</td>
 <th>Target_Column_Sort_Order</td>
 <th>Target_Primary_Key_Physical_Name</td>
+<th>Record_Tracking_Satellite</td>
 </tr>
 <tr>
 <td>H0001</td>
@@ -73,6 +78,7 @@ See the following example values for each column. In total, they describe the hu
 <td>SolutionNumber</td>
 <td>1</td>
 <td>hk_solution_h</td>
+<td>1</td>
 </tr>
 <tr>
 <td>H0001</td>
@@ -83,6 +89,7 @@ See the following example values for each column. In total, they describe the hu
 <td>TestNumber</td>
 <td>2</td>
 <td>hk_solution_h</td>
+<td>1</td>
 </tr>
 </table>
 </div>

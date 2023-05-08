@@ -20,12 +20,15 @@ To use the generated models, a [dbt project](https://docs.getdbt.com/docs/get-st
 
 You can find DDL scripts and templates for the metadata tables and the excel sheet [here]((https://github.com/ScalefreeCOM/turbovault4dbt/tree/main/metadata_ddl)). 
 
-Your metadata needs to be stored in the following five tables/worksheets: 
+Your metadata needs to be stored in the following eight tables/worksheets: 
 - [source_data](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/source-data)
-- [hub_entities](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/hubs)
-- [link_entities](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/links)
-- [hub_satellites](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/hub-satellites)
-- [link_satellites](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/link-satellites)
+- [standard_hub](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/hubs)
+- [standard_link](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/links)
+- [standard_satellite](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/hub-satellites)
+- [multiactive_satellite](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/link-satellites)
+- [non_historized_satellite](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/link-satellites)
+- [non_historized_link](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/link-satellites)
+- [pit](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/link-satellites)
 
 
 
@@ -61,7 +64,11 @@ On the left side you can select which object types you want to generate. These a
 - [Hub](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Hubs)
 - Satellite (both [version 0](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Standard-Satellite-v0) and [version 1](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Standard-Satellite-v1))
 - [Link](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Standard-Link)
-
+- Multiactive Satellite (both [version 0](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Multi-Active-Satellite-v0) and [version 1](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Multi-Active-Satellite-v1))
+- [Non_Historized_Satellite](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Non-Historized-Satellite)
+- [Non_Historized_Link](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Non-Historized-Link)
+- [Dependent_Child_Link](https://github.com/ScalefreeCOM/datavault4dbt/wiki/Standard-Link)
+- [Point_In_Time](https://github.com/ScalefreeCOM/datavault4dbt/wiki/PIT)
 
 The right side lists all available source objects inside the connected metadata storage. You can select as many of them as you like.
 

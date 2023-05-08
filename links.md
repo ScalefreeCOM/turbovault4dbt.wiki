@@ -44,6 +44,10 @@ The following columns are required in the table / worksheet called "standard_lin
 <td>An optional column to give the prejoined business key an alias. </td>
 </tr>
 <tr>
+<td>Hub_identifier</td>
+<td>The unique identifier of the parent hub entity this link is attached to.  Defined in the metadata</td>
+</tr>
+<tr>
 <td>Hub_primary_key_physical_name</td>
 <td>The physical name of the primary key / hash key column of a referenced hub.</td>
 </tr>
@@ -59,12 +63,18 @@ The following columns are required in the table / worksheet called "standard_lin
 <td>Target_Primary_Key_Physical_Name</td>
 <td>The physical name of the primary key / hash key for the link object.</td>
 </tr>
+<tr>
+<td>Record_Tracking_Satellite</td>
+<td>A flag that indicates if a record tracking satellite should be generated. Inputs are 1 and 0 or empty. 1 if you want to create a record trecking satellite, 0 or empty if not.</td>
+</tr>
 </table>
 
+## Dependent Child 
+
+Turbovault4dbt also allows the generation of dependent child links, therefore you just have to leave the three coloumns for the Hub_identifier, Hub_primary_key_physical_name and Target_column_physical_name empty. An example is shown below.
 
 
-
-## Example
+## Example Standard Link
 
 See the following example values for each column. In total, they describe the link "solution_contact_sfdc_l" between the hubs "solution_h" and "contact_h" from the source system "Salesforce".
 <div align="center" >
@@ -83,6 +93,7 @@ See the following example values for each column. In total, they describe the li
 <th>Target_column_physical_name</td>
 <th>Target_Column_Sort_Order</td>
 <th>Target_Primary_Key_Physical_Name</td>
+<th>Record_Tracking_Satellite</td>
 </tr>
 <tr>
 <td>L0001</td>
@@ -97,6 +108,7 @@ See the following example values for each column. In total, they describe the li
 <td>hk_contact_h</td>
 <td>2</td>
 <td>hk_solution_contact_sfdc_l</td>
+<td>1</td>
 </tr>
 <tr>
 <td>L0001</td>
@@ -111,6 +123,11 @@ See the following example values for each column. In total, they describe the li
 <td>hk_solution_h</td>
 <td>1</td>
 <td>hk_solution_contact_sfdc_l</td>
+<td>1</td>
 </tr>
 </table>
 </div>
+
+## Example Dependent Child Link
+
+See the following example values for each column. In total, they describe the dependet child link "" between the hubs "" and "" from the source system "".
