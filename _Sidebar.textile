@@ -3,13 +3,15 @@
 # "The Metadata":metadata
 ## "Source Data":source-data
 ## "Standard Hub":hubs
-## "Link Entities"
+## Link Entities:
 ### "Standard Links":links
 ### "Non-Historized Links":nh-links
-## "Satellites":
+## Satellites:
 ### "Standard Satellites":standard-satellites
 ### "Non-Historized Satellites":nh-satellites
 ### "Multi-Active Satellites":ma-satellites
 ## "Point-In-Time Tables":PIT
 # "Connect to your Metadata":connect-to-metadata
 # "Config.ini":config
+# "Visualization":er-diagram
+# "sources.yml":yml-generation
