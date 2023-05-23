@@ -1,13 +1,12 @@
 # Config.ini
 
-The config.ini is the main spot for users to configure their Turbovault4dbt experience. It features both general and adapter specific parameters. You are good to go to directly use the template file inside this repository, and simply fill out everything that you want to use or change. **It is not required to remove the parameters of unused adapters.**
-
-### This is how the config.ini template looks like:
+The config.ini is the main spot for users to configure their Turbovault4dbt experience. It features both general and adapter-specific parameters. You are good to go to directly use the template file inside this repository, and simply fill out everything that you want to use or change. **It is not required to remove the parameters of unused adapters.*This is what the config.ini template looks like:
 
     [BigQuery]
     stage_schema =
     rdv_schema =
     metadata_dataset =
+    project_id =
     hashdiff_naming = hd_@@SatName
     model_path = ../models/BigQuery/@@entitytype/@@SourceSystem/
     credential_path =
@@ -51,7 +50,7 @@ The config.ini is the main spot for users to configure their Turbovault4dbt expe
 </tr>
 <tr>
 <td>rdv_schema</td>
-<td>Since we recommend to store the Raw Vault inside a different schema than the stages, you can configure a seperate schema for Raw Vault objects here. The effect is the same as of the parameter "stage_schema". </td>
+<td>Since we recommend storing the Raw Vault inside a different schema than the stages, you can configure a separate schema for Raw Vault objects here. The effect is the same as of the parameter "stage_schema". </td>
 </tr>
 <tr>
 <td>hashdiff_naming</td>
@@ -59,12 +58,10 @@ The config.ini is the main spot for users to configure their Turbovault4dbt expe
 </tr>
 <tr>
 <td>model_path</td>
-<td>The local path within your system where the generated models should be stored at. It must be set to a local path based on the location of the "turbovault_<adapter>.py" files. We recommend to store the models outside of your Turbovault directory. You should use the two placeholders "@@entitytype" and "@@SourceSystem" to organize your models for better overview. Turbovault4dbt automatically includes the current timestamp inside the output directory structure to enable full historization. </td>
+<td>The local path within your system where the generated models should be stored at. It must be set to a local path based on the location of the "turbovault_<adapter>.py" files. We recommend storing the models outside of your Turbovault directory. You should use the two placeholders "@@entitytype" and "@@SourceSystem" to organize your models for a better overview. Turbovault4dbt automatically includes the current timestamp inside the output directory structure to enable full historicization. </td>
 </tr>
 
 </table>
 </div>
 
-## Adapter Configuration Parameters
-
-For adapter specific parameters check out the guide on [how to connect to your metadata](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/connect-to-metadata).
+## Adapter Configuration ParametersFor adapter-specific parameters check out the guide on [how to connect to your metadata](https://github.com/ScalefreeCOM/turbovault4dbt/wiki/connect-to-metadata).

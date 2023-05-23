@@ -2,9 +2,16 @@
 # "Installation":installation
 # "The Metadata":metadata
 ## "Source Data":source-data
-## "Hub Entities":hubs
-## "Link Entities":links
-## "Hub Satellites":hub-satellites
-## "Link Satellites":link-satellites
+## "Standard Hub":standard-hub
+## Link Entities:
+### "Standard Link":standard-link
+### "Non-Historized Link":non-Historized-link
+## Satellite:
+### "Standard Satellite":standard-satellite
+### "Non-Historized Satellite":non-Historized-satellite
+### "Multi-Active Satellite":multiactive-satellite
+## "Point-In-Time Table":Point-In-Time
+# "dbt YML-Files":dbt-YML-Files
+# "Visualization of Your Raw Vault":Visualization-of-Your-Raw-Vault
 # "Connect to your Metadata":connect-to-metadata
 # "Config.ini":config

@@ -4,7 +4,7 @@ This table is all about defining your source objects of data. Here you configure
 
 ## Columns
 
-The following columns are required in the table / worksheet called "source_data" inside your metadata: 
+The following columns are required in the table/worksheet called "source_data" inside your metadata: 
 
 <table border="1" cellpadding = "5">
 
@@ -18,7 +18,7 @@ The following columns are required in the table / worksheet called "source_data"
 </tr>
 <tr>
 <td>Source_System</td>
-<td>The name of this objects source system. Will be used for the GUI selection. </td>
+<td>The name of this object's source system. Will be used for the GUI selection. </td>
 </tr>
 <tr>
 <td>Source_Object</td>
@@ -46,12 +46,16 @@ The static part inside the record source column. Check [here](https://github.com
 <td>Load_Date_Column</td>
 <td>The name of the column that holds info about the load date of the data. </td>
 </tr>
+<tr>
+<td>Group_Name(optional)</td>
+<td>Defines to which group this entry belongs, for the visualization of the entities</td>
+</tr>
 </table>
 
 
 ## Example
 
-See the following example values for each column. In total, they describe the object "Solution" from the source system "Salesforce".
+See the following example values for each column. In total, they describe the object "Solution" from the source system "Salesforce" and the object "Part" from the source system "TPC-H".
 <div align="center" >
 <table border="1" cellpadding = "5">
 
@@ -64,6 +68,7 @@ See the following example values for each column. In total, they describe the ob
 <th>Record_Source_Column</td>
 <th>Static_Part_of_Record_Source_Column</td>
 <th>Load_Date_Column</td>
+<th>Group_Name</td>
 </tr>
 <tr>
 <td>SRC0001</td>
@@ -74,6 +79,18 @@ See the following example values for each column. In total, they describe the ob
 <td>rsrc_file </td>
 <td>*/SALESFORCE/06sIPY/Solution/*</td>
 <td>edwLoadDate </td>
+<td>solution </td>
+</tr>
+<tr>
+<td>SRC0002</td>
+<td>TPCH</td>
+<td>Part </td>
+<td>TPC-H_SF1 </td>
+<td>Part </td>
+<td>!Part </td>
+<td>Part</td>
+<td>GETDATE()</td>
+<td>Part</td>
 </tr>
 </table>
 </div>

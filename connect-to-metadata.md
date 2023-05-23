@@ -28,7 +28,7 @@ To connect Turbovault4dbt with your Snowflake Account, you have to add the follo
 - **warehouse**: Name of the default warehouse to use.
 - **role**: Name of the default role to use.
 - **meta_schema**: Name of the schema inside the database that holds the five [metadata](metadata.md) tables. 
-- **credential_path**: Absolute path to an .ini file that needs to look like this:
+- **credential_path**: Absolute path to a .ini file that needs to look like this:
 
 ### 
 
@@ -47,13 +47,15 @@ To connect Turbovault4dbt with your Snowflake Account, you have to add the follo
 - [Create and download](https://cloud.google.com/iam/docs/creating-managing-service-account-keys) a JSON Account Key for your Service Account
 
 
-To connect Turbovault4dbt with your Google BigQuery database, you have to add the following 2 parameters to your config.ini:
+To connect Turbovault4dbt with your Google BigQuery database, you have to add the following 3 parameters to your config.ini:
 
     [BigQuery]
     metadata_dataset = <your_dataset>
+    project_id = <your_project>
     credential_path = <absolute_path_of_credential_file>
 
 - **metadata_dataset**: Name of the dataset (aka schema) within the database that your credentials have access to.
+- **project_id**: ID of the project within your organization that your credentials have access to.
 - **credential_path**: The absolute path of the JSON file that holds the Account Key for your Service Account. Must include the actual file name.
 
 ## Excel
@@ -83,5 +85,5 @@ To connect TurboVault4dbt to your Google Sheet, you have to add the following 2 
     sheet_url = <url_to_google_sheet>
     gcp_oauth_credentials = <absolute_path_to_credentials>
 
-- **sheet_url**: The URL of your google share. Retrieve it by using "Share"->"Copy Link"
+- **sheet_url**: The URL of your Google share. Retrieve it by using "Share"->"Copy Link"
 - **gcp_oauth_credentials**: The absolute path to the OAuth credential JSON file on your local machine. Must include the actual file name. 
