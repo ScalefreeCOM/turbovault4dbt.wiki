@@ -76,7 +76,7 @@ You can also generate the [sources.yml](https://github.com/ScalefreeCOM/turbovau
 Now you can click on "start" and Turbovault4dbt will generate all necessary dbt models that work with datavault4dbt!
 
 ## Releases
-[v1.1.0 (22.05.2023)](https://github.com/ScalefreeCOM/turbovault4dbt/releases/tag/v1.1.0) - Current Version<br>
+[v1.1.0 (23.05.2023)](https://github.com/ScalefreeCOM/turbovault4dbt/releases/tag/v1.1.0) - Current Version<br>
 [v1.0.3 (16.02.2023)](https://github.com/ScalefreeCOM/turbovault4dbt/releases/tag/v1.0.3)<br>
 [v1.0.2 (13.02.2023)](https://github.com/ScalefreeCOM/turbovault4dbt/releases/tag/v1.0.2)<br>
 [v1.0.1 (30.01.2023)](https://github.com/ScalefreeCOM/turbovault4dbt/releases/tag/v1.0.1)<br>
